@@ -1,0 +1,40 @@
+{
+  "updated_at": "2026-12-01T10:21:19Z",
+  "packages": [
+    {
+      "id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+      "location": "oci/team-secops/k8s-hello-secops-test-0000/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:oci/staking-widget?repository_url=registry.dev.k8s-dev.org%2Fteam-si%2Fstaking-widget",
+      "location": "oci/registry.dev.k8s-dev.org/team-si/staking-widget/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:oci/staking-widget?repository_url=registry.staging.k8s-staging.org%2Fteam-si%2Fstaking-widget",
+      "location": "oci/registry.staging.k8s-staging.org/team-si/staking-widget/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:oci/staking-widget?repository_url=registry.prod.k8s-prod.org%2Fteam-si%2Fstaking-widget",
+      "location": "oci/registry.prod.k8s-prod.org/team-si/staking-widget/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:oci/staking-vault-widget?repository_url=registry.dev.k8s-dev.org%2Fteam-si%2Fstaking-vault-widget",
+      "location": "oci/registry.dev.k8s-dev.org/team-si/staking-vault-widget/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:oci/staking-vault-widget?repository_url=registry.staging.k8s-staging.org%2Fteam-si%2Fstaking-vault-widget",
+      "location": "oci/registry.staging.k8s-staging.org/team-si/staking-vault-widget/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:oci/staking-vault-widget?repository_url=registry.prod.k8s-prod.org%2Fteam-si%2Fstaking-vault-widget",
+      "location": "oci/registry.prod.k8s-prod.org/team-si/staking-vault-widget/vex.json",
+      "format": "openvex"
+    }
+  ]
+}

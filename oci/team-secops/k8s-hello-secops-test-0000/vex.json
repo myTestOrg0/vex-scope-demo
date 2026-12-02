@@ -1,0 +1,168 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/lidofinance/vex/blob/main/oci/team-secops/k8s-hello-secops-test-0000/vex.json",
+  "author": "SecOps",
+  "timestamp": "2026-11-24T00:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107496"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/libcrypto3@3.5.8-r1"
+            },
+            {
+              "@id": "pkg:apk/alpine/libssl3@3.5.8-r1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-95691"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/libcrypto3@3.5.8-r1"
+            },
+            {
+              "@id": "pkg:apk/alpine/libssl3@3.5.8-r1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-95692"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/libcrypto3@3.5.8-r1"
+            },
+            {
+              "@id": "pkg:apk/alpine/libssl3@3.5.8-r1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-88822"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/libcrypto3@3.5.8-r1"
+            },
+            {
+              "@id": "pkg:apk/alpine/libssl3@3.5.8-r1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-88823"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/libcrypto3@3.5.8-r1"
+            },
+            {
+              "@id": "pkg:apk/alpine/libssl3@3.5.8-r1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107891"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/musl-utils@1.2.5-r23"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-103111"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/pcre2@10.48-r0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-85091"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/k8s-hello-secops-test-0000?repository_url=harbor-core:80%2Fteam-secops%2Fk8s-hello-secops-test-0000",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/alpine/zlib@1.3.2-r0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "TEST entry to check whitelist scoping; applies to the SecOps sandbox image only."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "test",
+  "author": "TEST",
+  "timestamp": "2026-12-02T00:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "GHSA-2xp9-vwfh-vxw4"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/vex-e2e?repository_url=ghcr.io%2Fmytestorg0%2Fvex-e2e",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/next@12.3.7"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-2464-fhr4-w9xw"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/vex-e2e?repository_url=ghcr.io%2Fmytestorg0%2Fvex-e2e",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/next@12.3.7"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
       },
       "products": [
         {
-          "@id": "pkg:oci/vex-e2e?repository_url=ghcr.io%2Fmytestorg0%2Fvex-e2e",
+          "@id": "pkg:oci/vex-e2e?repository_url=harbor-core:80%2Fmytestorg0%2Fvex-e2e",
           "subcomponents": [
             {
               "@id": "pkg:npm/next@12.3.7"
@@ -28,7 +28,7 @@
       },
       "products": [
         {
-          "@id": "pkg:oci/vex-e2e?repository_url=ghcr.io%2Fmytestorg0%2Fvex-e2e",
+          "@id": "pkg:oci/vex-e2e?repository_url=harbor-core:80%2Fmytestorg0%2Fvex-e2e",
           "subcomponents": [
             {
               "@id": "pkg:npm/next@12.3.7"

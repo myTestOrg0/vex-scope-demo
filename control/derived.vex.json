@@ -1,0 +1,350 @@
+{
+ "@context": "https://openvex.dev/ns/v0.2.0",
+ "@id": "control-CVE-2026-125709",
+ "author": "TEST: copy of the Docker Hardened Images statement, only the image product id is changed",
+ "timestamp": "2026-12-03T00:00:00Z",
+ "version": 1,
+ "statements": [
+  {
+   "@id": "3a7f291f-17ab-5d34-b7ea-41ae8a3a9075",
+   "vulnerability": {
+    "name": "CVE-2026-125709"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/app?repository_url=harbor-core:80%2Fteam%2Fapp",
+     "subcomponents": [
+      {
+       "@id": "pkg:deb/debian/gcc-12@12.2.0-14%2Bdeb12u1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32asan8"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32atomic1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gcc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gcc-s1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gfortran-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gfortran5"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32go-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32go21"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gomp1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gphobos-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32gphobos3"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32itm1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32lsan0"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32objc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32objc4"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32quadmath0"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32stdc++-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32stdc++6"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32stdc++6-12-dbg"
+      },
+      {
+       "@id": "pkg:deb/debian/lib32ubsan1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64asan8"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64atomic1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gcc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gcc-s1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gfortran-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gfortran5"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64go-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64go21"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gomp1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gphobos-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64gphobos3"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64itm1"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64objc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64objc4"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64quadmath0"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64stdc++-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64stdc++6"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64stdc++6-12-dbg"
+      },
+      {
+       "@id": "pkg:deb/debian/lib64ubsan1"
+      },
+      {
+       "@id": "pkg:deb/debian/libasan8"
+      },
+      {
+       "@id": "pkg:deb/debian/libatomic1"
+      },
+      {
+       "@id": "pkg:deb/debian/libcc1-0"
+      },
+      {
+       "@id": "pkg:deb/debian/libgcc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libgcc-s1"
+      },
+      {
+       "@id": "pkg:deb/debian/libgcc-s2"
+      },
+      {
+       "@id": "pkg:deb/debian/libgcc-s4"
+      },
+      {
+       "@id": "pkg:deb/debian/libgccjit-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libgccjit0"
+      },
+      {
+       "@id": "pkg:deb/debian/libgfortran-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libgfortran5"
+      },
+      {
+       "@id": "pkg:deb/debian/libgm2-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libgm2-17"
+      },
+      {
+       "@id": "pkg:deb/debian/libgnat-12"
+      },
+      {
+       "@id": "pkg:deb/debian/libgo-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libgo21"
+      },
+      {
+       "@id": "pkg:deb/debian/libgomp-plugin-amdgcn1"
+      },
+      {
+       "@id": "pkg:deb/debian/libgomp-plugin-nvptx1"
+      },
+      {
+       "@id": "pkg:deb/debian/libgomp1"
+      },
+      {
+       "@id": "pkg:deb/debian/libgphobos-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libgphobos3"
+      },
+      {
+       "@id": "pkg:deb/debian/libhwasan0"
+      },
+      {
+       "@id": "pkg:deb/debian/libitm1"
+      },
+      {
+       "@id": "pkg:deb/debian/liblsan0"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32atomic1"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gcc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gcc-s1"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gfortran-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gfortran5"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32go-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32go21"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gomp1"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gphobos-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32gphobos3"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32objc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32objc4"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32stdc++-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32stdc++6"
+      },
+      {
+       "@id": "pkg:deb/debian/libn32stdc++6-12-dbg"
+      },
+      {
+       "@id": "pkg:deb/debian/libobjc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libobjc4"
+      },
+      {
+       "@id": "pkg:deb/debian/libquadmath0"
+      },
+      {
+       "@id": "pkg:deb/debian/libstdc++-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libstdc++-12-pic"
+      },
+      {
+       "@id": "pkg:deb/debian/libstdc++6"
+      },
+      {
+       "@id": "pkg:deb/debian/libstdc++6-12-dbg"
+      },
+      {
+       "@id": "pkg:deb/debian/libtsan2"
+      },
+      {
+       "@id": "pkg:deb/debian/libubsan1"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32asan8"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32atomic1"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gcc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gcc-s1"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gfortran-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gfortran5"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32go-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32go21"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gomp1"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gphobos-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32gphobos3"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32itm1"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32lsan0"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32objc-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32objc4"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32quadmath0"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32stdc++-12-dev"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32stdc++6"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32stdc++6-12-dbg"
+      },
+      {
+       "@id": "pkg:deb/debian/libx32ubsan1"
+      }
+     ]
+    }
+   ],
+   "status": "not_affected",
+   "status_notes": "Marked no-dsa by Debian Security Team; see https://security-tracker.debian.org/tracker/CVE-2026-125709",
+   "justification": "vulnerable_code_cannot_be_controlled_by_adversary",
+   "timestamp": "2026-11-15T22:21:57.207Z"
+  }
+ ]
+}
